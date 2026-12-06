@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-05T07:08:27.800Z",
+  "generatedAt": "2026-12-06T06:56:36.064Z",
   "source": "github-actions",
   "items": [
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
       "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T06:57:02.000Z",
-      "excerpt": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "summary": "Anthropic investor Jaan Tallinn warns that without government action, AI could cause human extinction within a few years."
+      "pubDate": "2026-12-06T06:08:49.000Z",
+      "excerpt": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
+      "summary": "Kemi Badenoch says plans to fund the BBC through a Netflix-style tax are unfair and should be reconsidered."
     },
     {
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
       "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T06:47:58.000Z",
-      "excerpt": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-      "summary": "Divock Origi has swapped football for Harvard."
+      "pubDate": "2026-12-06T06:08:17.000Z",
+      "excerpt": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
+      "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
     },
     {
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T06:05:01.000Z",
-      "excerpt": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
-    },
-    {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T06:02:51.000Z",
-      "excerpt": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
-    },
-    {
-      "title": "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T06:02:09.000Z",
-      "excerpt": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
-      "summary": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City."
-    },
-    {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T05:25:10.000Z",
-      "excerpt": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
-    },
-    {
-      "title": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T05:18:05.000Z",
-      "excerpt": "A mix of stories make up Saturday's papers.",
-      "summary": "A mix of stories make up Saturday's papers."
-    },
-    {
-      "title": "Mayor Luke Campbell quits Reform UK",
-      "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-05T05:10:55.000Z",
-      "excerpt": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
-      "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do."
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
       "feedTitle": "Hacker News",
-      "pubDate": "2026-12-05T04:52:49.000Z",
+      "pubDate": "2026-12-06T05:37:18.000Z",
       "excerpt": "Comments",
       "summary": "Comments"
     },
     {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "feedTitle": "Hacker News",
-      "pubDate": "2026-12-05T04:34:53.000Z",
+      "pubDate": "2026-12-06T04:03:56.000Z",
       "excerpt": "Comments",
       "summary": "Comments"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-06T03:04:45.000Z",
+      "excerpt": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-06T02:39:16.000Z",
+      "excerpt": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
+      "summary": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base."
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "feedTitle": "Hacker News",
+      "pubDate": "2026-12-06T02:30:00.000Z",
+      "excerpt": "Comments",
+      "summary": "Comments"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "feedTitle": "Hacker News",
+      "pubDate": "2026-12-06T02:14:12.000Z",
+      "excerpt": "Comments",
+      "summary": "Comments"
+    },
+    {
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "feedTitle": "Hacker News",
+      "pubDate": "2026-12-06T02:03:12.000Z",
+      "excerpt": "Comments",
+      "summary": "Comments"
+    },
+    {
+      "title": "The battle to boost children's speaking skills in the age of screens",
+      "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-06T01:28:11.000Z",
+      "excerpt": "The government says oracy should be the foundation of every lesson in English schools.",
+      "summary": "The government says oracy should be the foundation of every lesson in English schools."
     }
   ]
 }
