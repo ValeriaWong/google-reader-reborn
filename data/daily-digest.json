@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-06T06:56:36.064Z",
+  "generatedAt": "2026-12-07T07:31:34.430Z",
   "source": "github-actions",
   "items": [
     {
-      "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "title": "Meghan shares rare Christmas message from Prince Archie and Princess Lilibet",
+      "link": "https://www.bbc.co.uk/news/videos/cve87jz4e2d8o?at_medium=RSS&at_campaign=rss",
       "feedTitle": "BBC News",
-      "pubDate": "2026-12-06T06:08:49.000Z",
-      "excerpt": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
-      "summary": "Kemi Badenoch says plans to fund the BBC through a Netflix-style tax are unfair and should be reconsidered."
+      "pubDate": "2026-12-07T07:08:58.000Z",
+      "excerpt": "The Duchess of Sussex shares a rare recording of her family during a Magic Radio special, in which she hosted a one-off Christmas programme.",
+      "summary": "Meghan shared a rare Christmas recording of Archie and Lilibet during a one-off Magic Radio special she hosted."
     },
     {
-      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+      "title": "Hospital bosses given one month to draw up plans to end corridor care",
+      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
       "feedTitle": "BBC News",
-      "pubDate": "2026-12-06T06:08:17.000Z",
-      "excerpt": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
-      "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
+      "pubDate": "2026-12-07T07:08:15.000Z",
+      "excerpt": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+      "summary": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028."
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "Pakistan says India's spy agency behind deadly copper mine attack",
+      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T06:31:18.000Z",
+      "excerpt": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\"."
+    },
+    {
+      "title": "Peter Murrell: Who will get the motorhome?",
+      "link": "https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T06:13:35.000Z",
+      "excerpt": "Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP.",
+      "summary": "Prosecutors are to begin trying to recover the money the former SNP chief executive embezzled from the SNP."
+    },
+    {
+      "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+      "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T06:03:35.000Z",
+      "excerpt": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+      "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer."
+    },
+    {
+      "title": "'They hate you,' Zelensky warns UK about Russia",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T05:49:18.000Z",
+      "excerpt": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets."
+    },
+    {
+      "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T05:24:31.000Z",
+      "excerpt": "The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines.",
+      "summary": "The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines."
+    },
+    {
+      "title": "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
+      "link": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T04:59:57.000Z",
+      "excerpt": "Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident.",
+      "summary": "Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident."
+    },
+    {
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-07T04:25:00.000Z",
+      "excerpt": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;",
+      "link": "https://chetaslua.github.io/pelican-ride/",
       "feedTitle": "Hacker News",
-      "pubDate": "2026-12-06T05:37:18.000Z",
+      "pubDate": "2026-12-07T03:41:28.000Z",
       "excerpt": "Comments",
       "summary": "Comments"
-    },
-    {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "feedTitle": "Hacker News",
-      "pubDate": "2026-12-06T04:03:56.000Z",
-      "excerpt": "Comments",
-      "summary": "Comments"
-    },
-    {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-06T03:04:45.000Z",
-      "excerpt": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
-    },
-    {
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-06T02:39:16.000Z",
-      "excerpt": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
-      "summary": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base."
-    },
-    {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "feedTitle": "Hacker News",
-      "pubDate": "2026-12-06T02:30:00.000Z",
-      "excerpt": "Comments",
-      "summary": "Comments"
-    },
-    {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "feedTitle": "Hacker News",
-      "pubDate": "2026-12-06T02:14:12.000Z",
-      "excerpt": "Comments",
-      "summary": "Comments"
-    },
-    {
-      "title": "Open Music Theory",
-      "link": "https://viva.pressbooks.pub/openmusictheory/",
-      "feedTitle": "Hacker News",
-      "pubDate": "2026-12-06T02:03:12.000Z",
-      "excerpt": "Comments",
-      "summary": "Comments"
-    },
-    {
-      "title": "The battle to boost children's speaking skills in the age of screens",
-      "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-06T01:28:11.000Z",
-      "excerpt": "The government says oracy should be the foundation of every lesson in English schools.",
-      "summary": "The government says oracy should be the foundation of every lesson in English schools."
     }
   ]
 }
