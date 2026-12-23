@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-22T06:17:49.781Z",
+  "generatedAt": "2026-12-23T05:38:50.961Z",
   "source": "github-actions",
   "items": [
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T06:00:17.000Z",
-      "excerpt": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+      "pubDate": "2026-12-23T04:51:32.000Z",
+      "excerpt": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes."
     },
     {
-      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-      "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T06:00:13.000Z",
-      "excerpt": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
-      "summary": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work."
-    },
-    {
-      "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-      "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T05:06:48.000Z",
-      "excerpt": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
-      "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
-    },
-    {
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "feedTitle": "Ars Technica",
-      "pubDate": "2026-12-22T03:49:39.000Z",
-      "excerpt": "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of…",
-      "summary": "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday."
-    },
-    {
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T03:36:05.000Z",
-      "excerpt": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-    },
-    {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T03:30:59.000Z",
-      "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
-    },
-    {
-      "title": "The Papers:  'He has broken me' and 'Silence isn't an option'",
-      "link": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T03:04:51.000Z",
-      "excerpt": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
-      "summary": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages."
-    },
-    {
-      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
-      "link": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T02:57:03.000Z",
-      "excerpt": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
-      "summary": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms."
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "feedTitle": "BBC News",
-      "pubDate": "2026-12-22T02:55:57.000Z",
-      "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-    },
-    {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "link": "https://news.ycombinator.com/item?id=51000903",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
       "feedTitle": "Hacker News",
-      "pubDate": "2026-12-22T02:25:42.000Z",
+      "pubDate": "2026-12-23T04:44:21.000Z",
       "excerpt": "Comments",
       "summary": "Comments"
+    },
+    {
+      "title": "WLBR is born: help us fund GIMP",
+      "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "feedTitle": "Hacker News",
+      "pubDate": "2026-12-23T04:20:28.000Z",
+      "excerpt": "Comments",
+      "summary": "Comments"
+    },
+    {
+      "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
+      "link": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T04:11:17.000Z",
+      "excerpt": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
+      "summary": "Former staff from a chain of cat cafes have accused the business of mistreating the animals."
+    },
+    {
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T04:06:40.000Z",
+      "excerpt": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+      "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season."
+    },
+    {
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T03:54:52.000Z",
+      "excerpt": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+    },
+    {
+      "title": "Severe weather threatens busy US holiday travel",
+      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T03:45:09.000Z",
+      "excerpt": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+    },
+    {
+      "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+      "link": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T02:59:01.000Z",
+      "excerpt": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
+      "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations."
+    },
+    {
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T02:35:21.000Z",
+      "excerpt": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House."
+    },
+    {
+      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "feedTitle": "BBC News",
+      "pubDate": "2026-12-23T02:27:39.000Z",
+      "excerpt": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
     }
   ]
 }
